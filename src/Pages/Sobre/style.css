@@ -1,0 +1,38 @@
+.sobre {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px;
+}
+
+.sobre-content {
+  max-width: 800px;
+  text-align: center;
+}
+
+.sobre-content h1 {
+  font-size: 42px;
+  margin-bottom: 30px;
+}
+
+.sobre-content p {
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+.agenda {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.agenda-item {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}

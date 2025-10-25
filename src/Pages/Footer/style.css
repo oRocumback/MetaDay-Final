@@ -1,0 +1,26 @@
+.parceiros {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 40px;
+  }
+  
+  .logos{
+    padding: 25px 25px;
+      width: 120px;
+      height: 120px;
+      border-radius: 100px;
+      text-align: center;
+    font-size: 13px;
+    margin-top: 40px;
+  }
+  
+  .cna {
+    padding: 5px 25px;
+      width: 200px;
+      height: 90px;
+      text-align: center;
+    font-size: 13px;
+    margin-top: 40px;
+    
+  }
